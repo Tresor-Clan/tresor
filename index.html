@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#0f0d08">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.trycloudflare.com; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.trycloudflare.com https://*.duckdns.org:3087; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com">
 <title>TRESOR Dashboard</title>
 <link rel="icon" href="icon.png">
 <style>
@@ -41,7 +41,7 @@ a:hover{background:#e9c550}a:focus-visible{outline:3px solid #fff;outline-offset
   const $ = i => document.getElementById(i), WARTEN = 75000;   // GitHub erlaubt 60 Abfragen pro Stunde
   const konto = location.hostname.split('.')[0], repo = location.pathname.split('/')[1];
   const quelle = `https://api.github.com/repos/${konto}/${repo}/contents/link.json?ref=link`;
-  const GUELTIG = /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/;   // nur dorthin wird weitergeleitet
+  const GUELTIG = /^https:\/\/[a-z0-9-]+\.(trycloudflare\.com|duckdns\.org:3087)$/;   // nur dorthin wird weitergeleitet
   const zeig = (t, p, still) => { $('t').textContent = t; $('p').textContent = p; $('m').classList.toggle('still', !!still); };
   const lebt = url => new Promise(ok => {   // Bild vom Dashboard laden: klappt nur, wenn der Bot wirklich läuft
     const b = new Image(), t = setTimeout(() => ok(false), 8000);
