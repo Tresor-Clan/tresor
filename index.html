@@ -5,25 +5,24 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#0f0d08">
+<meta name="theme-color" content="#0e0d0b">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' https://*.trycloudflare.com https://*.duckdns.org:3087; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src https://api.github.com">
 <title>TRESOR Dashboard</title>
 <link rel="icon" href="icon.png">
 <style>
 *{box-sizing:border-box;margin:0}
-body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;color:#f1e9d2;
- background:radial-gradient(70% 55% at 50% 30%,#2b220c 0,#0f0d08 70%) #0f0d08;font:17px/1.5 system-ui,"Segoe UI",Roboto,sans-serif;text-align:center}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:24px;color:#ece6d6;background:#0e0d0b;font:17px/1.5 system-ui,"Segoe UI",Roboto,sans-serif;text-align:center}
 main{width:100%;max-width:420px}
 img{width:min(170px,46vw);height:auto;border-radius:50%}
-h1{font-size:1.65rem;line-height:1.2;margin:18px 0 8px;color:#f3cf63}
-p{color:#c9bd9b;min-height:3em}
-.balken{height:4px;margin:22px auto;max-width:220px;border-radius:4px;background:#3a2f14;overflow:hidden}
-.balken::after{content:"";display:block;width:40%;height:100%;border-radius:4px;background:#d4af37;animation:lauf 1.3s ease-in-out infinite}
+h1{font-size:1.65rem;line-height:1.2;margin:18px 0 8px;color:#d4af37}
+p{color:#a99f87;min-height:3em}
+.balken{height:4px;margin:22px auto;max-width:220px;background:#2b261c;overflow:hidden}
+.balken::after{content:"";display:block;width:40%;height:100%;background:#d4af37;animation:lauf 1.3s ease-in-out infinite}
 @keyframes lauf{from{transform:translateX(-110%)}to{transform:translateX(260%)}}
 @media (prefers-reduced-motion:reduce){.balken::after{animation:none;width:100%;opacity:.6}}
 .still .balken{visibility:hidden}
-a{display:inline-block;padding:13px 26px;border-radius:10px;background:#d4af37;color:#1a1405;font-weight:700;text-decoration:none}
-a:hover{background:#e9c550}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+a{display:inline-block;padding:12px 24px;border-radius:3px;background:#d4af37;color:#1a1405;font-weight:700;text-decoration:none}
+a:hover{background:#e8cb6b}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 [hidden]{display:none!important}
 </style>
 </head>
